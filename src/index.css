@@ -11,3 +11,10 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Tailwind directives (requires tailwindcss + postcss setup) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Keep project-specific overrides below */
